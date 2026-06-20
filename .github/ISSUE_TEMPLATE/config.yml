@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 安全问题
+    url: https://github.com/Rookage/.github/blob/main/SECURITY.md
+    about: 请勿在公开 Issue 中披露敏感安全细节
